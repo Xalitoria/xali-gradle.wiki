@@ -1,22 +1,10 @@
-### Overview
+**xali-gradle**
 
-- [Home](Home)
-- [Installation](Installation)
+Docs moved to [wiki.xalitoria.com](https://wiki.xalitoria.com/xali-gradle/).
 
-### Configuration & Usage
-
-- [Plugin DSL](Plugin-DSL)
-- [Dev Servers and Publishing](Dev-Servers-and-Publishing)
-- [Version Catalog](Version-Catalog)
-
-### Reference
-
-- [Troubleshooting](Troubleshooting)
-
-### Links
-
-- [Repository](https://github.com/Xalitoria/xali-gradle)
-- [README](https://github.com/Xalitoria/xali-gradle/blob/main/README.md)
-- [Version Catalog (`libs.versions.toml`)](https://github.com/Xalitoria/xali-gradle/blob/main/libs.versions.toml)
-- [Releases](https://github.com/Xalitoria/xali-gradle/releases)
-- [Issues](https://github.com/Xalitoria/xali-gradle/issues)
+- [Overview](https://wiki.xalitoria.com/xali-gradle/)
+- [Installation](https://wiki.xalitoria.com/xali-gradle/installation/)
+- [Plugin DSL](https://wiki.xalitoria.com/xali-gradle/plugin-dsl/)
+- [Dev Servers and Publishing](https://wiki.xalitoria.com/xali-gradle/dev-servers-and-publishing/)
+- [Version Catalog](https://wiki.xalitoria.com/xali-gradle/version-catalog/)
+- [Troubleshooting](https://wiki.xalitoria.com/xali-gradle/troubleshooting/)

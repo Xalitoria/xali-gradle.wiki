@@ -1,1 +1,1 @@
-[Repository](https://github.com/Xalitoria/xali-gradle) · [README](https://github.com/Xalitoria/xali-gradle/blob/main/README.md) · [Issues](https://github.com/Xalitoria/xali-gradle/issues)
+Documentation has moved to **[wiki.xalitoria.com/xali-gradle/](https://wiki.xalitoria.com/xali-gradle/)** · [All Xalitoria Docs](https://wiki.xalitoria.com/)
